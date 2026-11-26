@@ -46,7 +46,7 @@ void setup()
 
 void draw()
 {
-  background(30,46,200);
+  background(210,0,10);
   for(int i=0;i<globos.size();i++)
   {
     globos.get(i).update();
